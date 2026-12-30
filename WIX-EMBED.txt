@@ -1,0 +1,1 @@
+<script defer src="https://YOUR-PROJECT.pages.dev/reviews/widget.js"></script>

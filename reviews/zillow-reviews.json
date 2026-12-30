@@ -1,0 +1,111 @@
+{
+  "name": "Zillow",
+  "mark": "Z",
+  "rating": 5,
+  "reviewCount": 73,
+  "asOf": "2026-12-28",
+  "url": "https://www.zillow.com/profile/JackieLeeRealtor",
+  "dataUrl": "",
+  "reviews": [
+    {
+      "name": "Deborah Yang",
+      "date": "2026-10-20",
+      "rating": 5,
+      "kind": "link",
+      "transaction": "Buyer",
+      "location": "South Pasadena",
+      "text": "",
+      "summary": "Praised Jackie and Stan for working with the listing agent and negotiating a competitive offer."
+    },
+    {
+      "name": "Ryan Boykin",
+      "date": "2026-09-09",
+      "rating": 5,
+      "kind": "testimonial",
+      "transaction": "Seller",
+      "location": "Arcadia",
+      "text": "My first realtor was horrible. My house sat on the market for over 90 days and got only one offer, which was more than $300,000 below the asking price. I looked up the top realtors in Arcadia, and Jackie immediately stood out. I ended up choosing Jackie to take over the listing, and it was the best decision I ever could have made. Jackie sprang into action. Staging the house the traditional way was not practical. Jackie used AI to stage the house and make a professional listing. Jackie was able to sell the house in 4 days! Jackie also fielded 3 backup offers. After the first buyer was noncommittal, Jackie wasted no time opening escrow with the backup buyer 3 days later. If you are ever in need of selling your house quickly, efficiently, and professionally, Jackie is definitely the realtor to go to.",
+      "summary": "Turned to Jackie after a prolonged listing with another agent and a disappointing initial offer."
+    },
+    {
+      "name": "Tatiana Alamo Boykin",
+      "date": "2026-09-09",
+      "rating": 5,
+      "kind": "testimonial",
+      "transaction": "Seller",
+      "location": "",
+      "text": "Jackie was absolutely wonderful throughout the entire process of listing and selling my home. Selling a house after 15 years was an emotional experience, and Jackie made everything feel as smooth and stress-free as possible. She was knowledgeable, responsive, professional, and truly went above and beyond every step of the way. I always felt like I was in good hands and that she genuinely cared about getting the best outcome for me. I couldn’t have asked for a better agent and would highly recommend Jackie to anyone looking to buy or sell a home!",
+      "summary": "Appreciated Jackie’s support through the emotional sale of a home after 15 years."
+    },
+    {
+      "name": "kimhoa bui",
+      "date": "2026-05-22",
+      "rating": 5,
+      "kind": "testimonial",
+      "transaction": "Buyer",
+      "location": "Rancho Palos Verdes",
+      "text": "We've had the pleasure of working with Jackie twice now, first to purchase our condo, and most recently to purchase our new house. She is everything you want in a realtor: extremely responsive, fast, efficient, knowledgeable, professional, and overall wonderful to work with. Buying a house in Los Angeles can definitely be stressful, and she was so great at keeping us informed and putting our anxieties at ease. She guided us step by step from searching for a house to making a strong and competitive offer to negotiating terms in our favor. We are so excited to grow our family in our new house. Highly recommend Jackie!",
+      "summary": "Returned to Jackie for a second purchase after previously buying a condo with her help."
+    },
+    {
+      "name": "anthony mcclaren",
+      "date": "2026-05-20",
+      "rating": 5,
+      "kind": "testimonial",
+      "transaction": "Buyer",
+      "location": "Rancho Palos Verdes",
+      "text": "Jackie is absolutely the best. She helped us purchase our condo 3 years ago and helped us buy our new home this week. I briefly scouted other agents during that 3 year gap but Jackie is so available, so attentive, so informed, and so business minded she made it an easy decision to remain with her. Even though I don’t like to communicate after hours or on the weekends she made it clear it did not bother her. She immediately knew of various challenges associated with property we viewed, knew market pricing dynamics, and knew local aspects of our final location for purchase. She made us feel at ease during stressful times and truly cared when we finally closed. She is well connected in the lending world and that helped us get qualified right away. I cannot say enough positive things about her. It’s also a family affair and her husband helped out as well as her daughter. She is a great mother and her family is beautiful which I think is also a reflection of her overall as a person. We will have other property needs in the future and will not hesitate to use Jackie!",
+      "summary": "Worked with Jackie again to buy a new home three years after their first purchase."
+    },
+    {
+      "name": "lindamailee",
+      "date": "2026-03-29",
+      "rating": 5,
+      "kind": "testimonial",
+      "transaction": "Buyer",
+      "location": "Montecito Heights, Los Angeles",
+      "text": "I was referred to Jackie by a friend who had also worked with her, and it quickly became clear why she comes so highly recommended. While I’ve been through a purchase before, this was my first time buying a single-family home, and Jackie’s expertise made a meaningful difference throughout the process. She has a sharp, trained eye when walking properties, quickly identifying potential problem areas, flagging things worth a closer look, and catching details I would have completely missed on my own. It gave me a lot of confidence knowing I had someone with her level of experience in my corner. She consistently advocated for me in ways I wouldn’t have thought to on my own, asking the right questions, pushing for the right things, and making sure I was in a strong position every step of the way. I always felt like she was genuinely looking out for me. Jackie is clearly doing exactly what she’s meant to do, combining deep expertise with a calm, supportive approach that makes all the difference.",
+      "summary": "A referral from a previous client led to a highly positive homebuying experience."
+    },
+    {
+      "name": "tpark218",
+      "date": "2026-03-09",
+      "rating": 5,
+      "kind": "testimonial",
+      "transaction": "Buyer",
+      "location": "Los Angeles",
+      "text": "Jackie did an amazing job in helping us purchase our new home. She was friendly and responsive and handled every unforeseen hiccup with efficiency and expertise. Not only was Jackie herself well-prepared, she made sure that we were well-prepared as well. Because of that, once we found our home, Jackie masterfully closed the deal.",
+      "summary": "Highlighted Jackie’s responsiveness and skill in resolving unexpected issues during the home purchase."
+    },
+    {
+      "name": "Larry Y",
+      "date": "2026-02-03",
+      "rating": 5,
+      "kind": "testimonial",
+      "transaction": "Buyer",
+      "location": "Monterey Park",
+      "text": "We had a fantastic experience working with Jackie in finding our beautiful home! She had a lot of insight on our search in the NELA area before we landed on a house in Monterey Park. Professional, resourceful, sharp, patient, and very keen on timing without being pushy. She was quick to point out potential pitfalls and bonuses to the multiple houses that we looked at. We felt that she was looking after our best interests and we appreciated the honesty. Jackie made the whole house search and coordination so much easier and friendly! My husband and I would work with Jackie again and absolutely recommend her to our loved ones.",
+      "summary": "Valued Jackie’s neighborhood insight while searching in Northeast Los Angeles before buying in Monterey Park."
+    },
+    {
+      "name": "RyanKwong9",
+      "date": "2025-07-04",
+      "rating": 5,
+      "kind": "testimonial",
+      "transaction": "Buyer",
+      "location": "Sierra Madre",
+      "text": "Working with Jackie Lee was one of the smoothest real estate experiences I’ve had. As someone who’s been through the homebuying process before, I truly appreciated Jackie’s professionalism, responsiveness, and deep understanding of the market. She anticipated challenges before they came up, provided clear guidance throughout, and always had our best interests in mind. Jackie stood out not just for her expertise, but for how personally invested she was in helping us find the right home. She was proactive, detail-oriented, and communicated everything in a way that made the process efficient and low-stress. From offer to closing, she kept things moving and handled any issues with confidence and care. If you’re looking for a sharp, experienced, and reliable agent who truly goes above and beyond—Jackie is the one to call. I wouldn’t hesitate to work with her again.",
+      "summary": "An experienced homebuyer described working with Jackie as an unusually smooth transaction."
+    },
+    {
+      "name": "justkshimizu",
+      "date": "2025-04-28",
+      "rating": 5,
+      "kind": "testimonial",
+      "transaction": "Buyer",
+      "location": "",
+      "text": "Jackie has been a phenomenal agent for us. She’s organized, knowledgeable, punctual, and always helpful and available. That was true when we purchased our home to even now, a year later, as we square away some final details. Jackie is extremely kind and very quick to respond, answering even the most trivial of questions we had. She was able to lower the purchasing price of the house by $30,000 and get us free solar as well, saving us a total of $40,000 through her negotiating! If anyone is looking for an extremely capable agent who is as helpful as they are knowledgeable, then Jackie is the person you want!",
+      "summary": "Highlighted Jackie’s organization, expertise, dependability, and availability throughout the purchase."
+    }
+  ]
+}
